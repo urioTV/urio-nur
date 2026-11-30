@@ -8,13 +8,13 @@
 # (0.8.0 needs 1.27), and a pinned buildGo1xxModule falls behind.
 buildGoModule rec {
   pname = "pig";
-  version = "0.8.0";
+  version = "0.9.0";
 
   src = fetchFromGitHub {
     owner = "MichaelKinsy";
     repo = "PiG";
     rev = "v${version}";
-    hash = "sha256-vzwrBJDEyxj0gZNePPeIbzhkq7cmPEAoNlc1hwpH85Q=";
+    hash = "sha256-7UobkB3FoyKp08yNYJI9kya+MUsb9aTP1xJA4cWXo1o=";
   };
 
   # The upstream project includes several unrelated Go tools in go.mod; only
